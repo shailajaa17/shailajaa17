@@ -8,6 +8,8 @@ building practical projects and exploring data-driven solutions.
 - 💻 Interested in Data Science and Machine Learning
 - 🌱 Currently improving my problem-solving skills
 - 🤝 Open to internships and learning opportunities
+- 📊 Completed a Data Science internship at Thiranex
+-  🏆 2nd Prize – Freshathon (Notely project)
 
 ### Skills
 Python | SQL | Machine Learning | Power BI
